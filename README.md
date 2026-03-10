@@ -28,7 +28,7 @@ elpaca を使っている場合は以下を init ファイルに追加する。
   (post-hatena-blog-id "your-blog.hatenablog.com"))
 ```
 
-elpaca を使っていない場合は `post-hatena.el` をロードパスの通ったディレクトリに配置し、`(require 'post-hatena)` を追加する。
+elpaca を使っていない場合は `post-hatena.el` を任意のディレクトリに配置し、`:load-path` でそのパスを指定するか `(require 'post-hatena)` を追加する。
 
 ## APIキーの設定
 
