@@ -330,7 +330,8 @@ POST-TYPE が nil の場合、投稿種別（publish/draft/schedule）をミニ�
                              nil t nil nil "publish"))))
          (scheduled-datetime
           (when (eq type 'schedule)
-            (post-hatena--read-scheduled-datetime (plist-get entry :date))))
+            (post-hatena--read-scheduled-datetime
+             (format-time-string "%Y-%m-%d %H:%M" (current-time)))))
          (label   (post-hatena--confirm-label type scheduled-datetime))
          (title   (plist-get entry :title))
          (api-key (post-hatena--get-api-key)))
