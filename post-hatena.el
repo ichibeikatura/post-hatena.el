@@ -84,9 +84,7 @@ nil の場合、~/.authinfo.gpg から自動取得を試みる。"
   "STR 内の XML 特殊文字をエスケープして返す。"
   (replace-regexp-in-string
    "&" "&amp;"
-   (replace-regexp-in-string
-    "<" "&lt;"
-    (replace-regexp-in-string ">" "&gt;" str))))
+   (replace-regexp-in-string "<" "&lt;" str)))
 
 (defun post-hatena--get-api-key ()
   "API キーを返す。
